@@ -4,4 +4,7 @@ const router = express.Router();
 router.post("/user/register", authcontroller.registerUser);
 router.post("/user/login", authcontroller.loginUser);
 router.post("/user/logout", authcontroller.logoutUser);
+router.post("/food-partner/register", authcontroller.registerFoodPartner);
+router.post("/food-partner/login", authcontroller.loginFoodPartner);
+router.post("/food-partner/logout", authcontroller.logoutFoodPartner);
 module.exports = router;
